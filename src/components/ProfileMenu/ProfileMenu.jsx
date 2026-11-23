@@ -15,7 +15,7 @@ function ProfileMenu( { pathname }) {
   }
 
   return (
-    <div className='profile-menu'>
+    <nav className='profile-menu'>
       <NavLink
         to={'/profile'}
         className='text text_type_main-medium profile-menu__link'
@@ -41,7 +41,7 @@ function ProfileMenu( { pathname }) {
           ? 'В этом разделе вы можете изменить свои персональные данные'
           : 'В этом разделе вы можете просмотреть свою историю заказов'}
       </p>
-    </div>
+    </nav>
   )
 }
 

@@ -113,10 +113,6 @@ body {
     letter-spacing: 0.07em;
 }
 
-/*.text_color_inactive {*/
-/*    color: var(--text-inactive-color);*/
-/*}*/
-
 .text_type_digits-default {
     font-weight: normal;
     font-size: 18px;
@@ -151,10 +147,6 @@ body {
     color: var(--color-red);
     position: absolute;
 }
-
-/*.text_color_success {*/
-/*    color: var(--colors-interface-success)*/
-/*}*/
 
 @media (max-width: 767px) {
     .text_type_main-extra-large {
