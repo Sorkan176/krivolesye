@@ -162,7 +162,6 @@ export function ShopProvider({ children }) {
     if (!user) {
       setCart([]);
       setFavorites([]);
-      return;
     }
   }, [user, loadingAuth]);
 

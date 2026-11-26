@@ -29,12 +29,36 @@ export async function getOrders() {
         good_id,
         title,
         price,
-        quantity
+        quantity,
+        image_path
       )
     `)
     .order('created_at', { ascending: false });
 
   if (error) throw error;
 
-  return data;
+  return adaptOrders(data);
+}
+
+export function adaptOrders(orders) {
+  return orders.map((order) => ({
+    ...order,
+
+    order_items: order.order_items.map((item) => {
+      let image = '';
+
+      if (item.image_path) {
+        const { data } = supabase.storage
+          .from('goods')
+          .getPublicUrl(item.image_path);
+
+        image = data.publicUrl;
+      }
+
+      return {
+        ...item,
+        image,
+      };
+    }),
+  }));
 }
