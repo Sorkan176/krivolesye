@@ -1,6 +1,6 @@
 import './SearchForm.css'
 import {useSearchStore} from "../../store.js";
-import {useEffect, useRef, useState} from "react";
+import {useEffect, useState} from "react";
 import {useLocation, useNavigate} from "react-router-dom";
 
 function SearchForm() {
@@ -9,7 +9,6 @@ function SearchForm() {
 
   const [query, setQuery] = useState('');
 
-  const inputRef = useRef(null);
   const location = useLocation();
   const navigate = useNavigate();
 
@@ -19,12 +18,6 @@ function SearchForm() {
     hide();
     setQuery('');
   }, [location.pathname]);
-
-  useEffect(() => {
-    if (visible) {
-      inputRef.current?.focus();
-    }
-  }, [visible]);
 
   const handleSubmit = (event) => {
     event.preventDefault();
@@ -43,12 +36,12 @@ function SearchForm() {
       <form className="search__form" onSubmit={handleSubmit}>
         <input
           name='search'
-          ref={inputRef}
           type="search"
           value={query}
           onChange={(event) => setQuery(event.target.value)}
           placeholder="Что ищем, путник?"
           className="search__input text text_type_main-default"
+          autoFocus={true}
         />
         <button type="submit" className="button search__button">
           <span className='text text_type_main-default_bold'>Поиск</span>

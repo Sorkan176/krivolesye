@@ -19,3 +19,7 @@
     transform: rotate(180deg);
     color: white;
 }
+
+.error__button {
+    background: none;
+}

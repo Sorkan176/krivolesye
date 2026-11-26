@@ -91,6 +91,8 @@ function EnterForm({
                 errors.name && touched.name ? 'enter-form__input_error' : ''
               }`}
               aria-invalid={Boolean(errors.name && touched.name)}
+              autoFocus={true}
+              required
             />
 
             {touched.name && errors.name && (
@@ -113,6 +115,8 @@ function EnterForm({
               errors.email && touched.email ? 'enter-form__input_error' : ''
             }`}
             aria-invalid={Boolean(errors.email && touched.email)}
+            autoFocus={!isRegister}
+            required
           />
 
           {touched.email && errors.email && (
@@ -136,6 +140,7 @@ function EnterForm({
                 : ''
             }`}
             aria-invalid={Boolean(errors.password && touched.password)}
+            required
           />
 
           {touched.password && errors.password && (
@@ -153,7 +158,7 @@ function EnterForm({
 
         {errorText && (
           <p className='text text_type_main-default enter-form__error text_error' role='alert'>
-            {errorText}, try with vpn
+            {errorText}, try without vpn
           </p>
         )}
 
