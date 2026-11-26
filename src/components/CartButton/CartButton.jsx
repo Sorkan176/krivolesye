@@ -1,5 +1,4 @@
 import './CartButton.css'
-import CartIcon from "../CartIcon/CartIcon.jsx";
 import useShop from "../../context/useShop.js";
 
 function CartButton({ good }) {
@@ -43,7 +42,7 @@ function CartButton({ good }) {
                 className="button cart-add-good__button"
                 aria-label="В корзину"
                 onClick={() => handleAddToCart(good)}>
-          <CartIcon/>
+          <span className='cart-add-good__icon' />
         </button>
     }
     </>

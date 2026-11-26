@@ -12,6 +12,12 @@
     padding: 0 4px 0;
 }
 
+.cart-add-good__icon {
+    height: 25px;
+    aspect-ratio: 1 / 1;
+    background: url("../../assets/cartIcon.svg") no-repeat center center;
+}
+
 .cart-add-good__button_minus, .cart-add-good__button_plus {
     cursor: pointer;
     background: none;
