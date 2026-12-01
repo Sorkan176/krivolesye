@@ -40,8 +40,6 @@ function GoodCard({good}) {
         )}
       </>
 
-      {/*<img className='good-card__img' src={good.images[0]?.src} alt={good.images[0]?.alt || good.title}*/}
-      {/*     onClick={(e) => onGoodClick(e, good.id)}/>*/}
       <div className='good-card__text '>
         <h3 className='text text_type_digits-medium good-card__price'>{good.price}₽</h3>
         <h4 className='text text_type_main-default good-card__title'>{good.title}</h4>

@@ -37,7 +37,6 @@
     --color-light-brown: #d3be98;
     --color-brown: #c3af89;
     --color-brown-transparent: rgba(171, 119, 96, 0.6);
-
 }
 
 
@@ -57,7 +56,6 @@ body {
 }
 
 /* Typography classes */
-
 .text {
     font-family: "Pangolin", cursive;
     margin: 0;
