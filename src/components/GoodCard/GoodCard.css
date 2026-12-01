@@ -114,6 +114,9 @@
         width: 90%;
         aspect-ratio: 17 / 25;
     }
+    .good-card-wrapper:last-child .good-card {
+        width: 45%;
+    }
     .good-card__text, .good-card__actions {
         margin-top: 0;
         padding: 0 15px 0;
